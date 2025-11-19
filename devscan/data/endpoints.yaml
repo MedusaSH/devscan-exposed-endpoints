@@ -1,0 +1,1840 @@
+- path: /actuator
+  risk: high
+  category: spring
+  description: Spring Boot Actuator root endpoint
+- path: /actuator/env
+  risk: critical
+  category: spring
+  description: Spring Boot environment variables exposed
+- path: /actuator/configprops
+  risk: critical
+  category: spring
+  description: Spring Boot configuration properties
+- path: /actuator/health
+  risk: low
+  category: spring
+  description: Spring Boot health check endpoint
+- path: /actuator/metrics
+  risk: high
+  category: spring
+  description: Spring Boot metrics endpoint
+- path: /actuator/info
+  risk: medium
+  category: spring
+  description: Spring Boot info endpoint
+- path: /actuator/beans
+  risk: high
+  category: spring
+  description: Spring Boot beans endpoint
+- path: /actuator/mappings
+  risk: high
+  category: spring
+  description: Spring Boot request mappings
+- path: /actuator/threaddump
+  risk: high
+  category: spring
+  description: Spring Boot thread dump
+- path: /actuator/heapdump
+  risk: critical
+  category: spring
+  description: Spring Boot heap dump
+- path: /actuator/loggers
+  risk: medium
+  category: spring
+  description: Spring Boot loggers configuration
+- path: /actuator/httptrace
+  risk: high
+  category: spring
+  description: Spring Boot HTTP trace
+- path: /actuator/scheduledtasks
+  risk: medium
+  category: spring
+  description: Spring Boot scheduled tasks
+- path: /actuator/auditevents
+  risk: high
+  category: spring
+  description: Spring Boot audit events
+- path: /actuator/caches
+  risk: medium
+  category: spring
+  description: Spring Boot caches
+- path: /actuator/conditions
+  risk: medium
+  category: spring
+  description: Spring Boot auto-configuration conditions
+- path: /actuator/shutdown
+  risk: critical
+  category: spring
+  description: Spring Boot shutdown endpoint
+- path: /debug
+  risk: high
+  category: debug
+  description: Generic debug endpoint
+- path: /debug/vars
+  risk: critical
+  category: debug
+  description: Debug variables endpoint
+- path: /debug/info
+  risk: high
+  category: debug
+  description: Debug info endpoint
+- path: /debug/pprof
+  risk: high
+  category: debug
+  description: Go pprof debug endpoint
+- path: /debug/requests
+  risk: high
+  category: debug
+  description: Debug requests endpoint
+- path: /debug/pprof/goroutine
+  risk: high
+  category: debug
+  description: Go goroutine profiler
+- path: /debug/pprof/heap
+  risk: critical
+  category: debug
+  description: Go heap profiler
+- path: /env
+  risk: critical
+  category: config
+  description: Environment variables endpoint
+- path: /config
+  risk: critical
+  category: config
+  description: Configuration endpoint
+- path: /config.json
+  risk: critical
+  category: config
+  description: Configuration JSON file
+- path: /config.xml
+  risk: critical
+  category: config
+  description: Configuration XML file
+- path: /.env
+  risk: critical
+  category: config
+  description: Environment file
+- path: /application.properties
+  risk: critical
+  category: config
+  description: Spring application properties
+- path: /application.yml
+  risk: critical
+  category: config
+  description: Spring application YAML
+- path: /application.yaml
+  risk: critical
+  category: config
+  description: Spring application YAML (alt)
+- path: /.git/config
+  risk: critical
+  category: config
+  description: Git configuration file
+- path: /.git/config.json
+  risk: critical
+  category: config
+  description: Git configuration JSON
+- path: /phpmyadmin
+  risk: critical
+  category: admin
+  description: phpMyAdmin interface
+- path: /phpMyAdmin
+  risk: critical
+  category: admin
+  description: phpMyAdmin interface (capitalized)
+- path: /pma
+  risk: critical
+  category: admin
+  description: phpMyAdmin alias
+- path: /adminer
+  risk: critical
+  category: admin
+  description: Adminer database management tool
+- path: /adminer.php
+  risk: critical
+  category: admin
+  description: Adminer PHP file
+- path: /admin
+  risk: high
+  category: admin
+  description: Generic admin panel
+- path: /administrator
+  risk: high
+  category: admin
+  description: Administrator panel
+- path: /wp-admin
+  risk: high
+  category: admin
+  description: WordPress admin panel
+- path: /wp-login.php
+  risk: medium
+  category: admin
+  description: WordPress login page
+- path: /server-status
+  risk: high
+  category: monitoring
+  description: Apache server status
+- path: /server-info
+  risk: high
+  category: monitoring
+  description: Apache server info
+- path: /status
+  risk: low
+  category: monitoring
+  description: Generic status endpoint
+- path: /health
+  risk: low
+  category: monitoring
+  description: Generic health check
+- path: /healthz
+  risk: low
+  category: monitoring
+  description: Kubernetes health check
+- path: /readyz
+  risk: low
+  category: monitoring
+  description: Kubernetes readiness check
+- path: /swagger-ui
+  risk: medium
+  category: api-docs
+  description: Swagger UI interface
+- path: /swagger-ui.html
+  risk: medium
+  category: api-docs
+  description: Swagger UI HTML
+- path: /swagger
+  risk: medium
+  category: api-docs
+  description: Swagger root
+- path: /swagger.json
+  risk: medium
+  category: api-docs
+  description: Swagger JSON specification
+- path: /swagger.yaml
+  risk: medium
+  category: api-docs
+  description: Swagger YAML specification
+- path: /api-docs
+  risk: medium
+  category: api-docs
+  description: API documentation endpoint
+- path: /api/docs
+  risk: medium
+  category: api-docs
+  description: API documentation
+- path: /openapi
+  risk: medium
+  category: api-docs
+  description: OpenAPI specification
+- path: /openapi.json
+  risk: medium
+  category: api-docs
+  description: OpenAPI JSON
+- path: /openapi.yaml
+  risk: medium
+  category: api-docs
+  description: OpenAPI YAML
+- path: /v2/api-docs
+  risk: medium
+  category: api-docs
+  description: Swagger v2 API docs
+- path: /v3/api-docs
+  risk: medium
+  category: api-docs
+  description: Swagger v3 API docs
+- path: /h2-console
+  risk: critical
+  category: database
+  description: H2 database console
+- path: /h2
+  risk: critical
+  category: database
+  description: H2 database console (alt)
+- path: /db
+  risk: high
+  category: database
+  description: Database interface
+- path: /database
+  risk: high
+  category: database
+  description: Database interface (alt)
+- path: /monitoring
+  risk: high
+  category: monitoring
+  description: Monitoring endpoint
+- path: /jmx
+  risk: high
+  category: monitoring
+  description: JMX endpoint
+- path: /jolokia
+  risk: critical
+  category: monitoring
+  description: Jolokia JMX bridge
+- path: /jolokia/read
+  risk: critical
+  category: monitoring
+  description: Jolokia read endpoint
+- path: /hawtio
+  risk: high
+  category: monitoring
+  description: Hawtio management console
+- path: /metrics
+  risk: high
+  category: monitoring
+  description: Metrics endpoint
+- path: /prometheus
+  risk: high
+  category: monitoring
+  description: Prometheus metrics endpoint
+- path: /.well-known/security.txt
+  risk: low
+  category: info
+  description: Security policy file
+- path: /robots.txt
+  risk: low
+  category: info
+  description: Robots.txt file
+- path: /sitemap.xml
+  risk: low
+  category: info
+  description: Sitemap XML
+- path: /.git
+  risk: critical
+  category: config
+  description: Git repository directory
+- path: /.svn
+  risk: critical
+  category: config
+  description: SVN repository directory
+- path: /.hg
+  risk: critical
+  category: config
+  description: Mercurial repository directory
+- path: /.DS_Store
+  risk: low
+  category: info
+  description: macOS directory metadata
+- path: /.idea
+  risk: medium
+  category: config
+  description: IntelliJ IDEA configuration
+- path: /.vscode
+  risk: medium
+  category: config
+  description: VS Code configuration
+- path: /.env
+  risk: critical
+  category: config
+  description: Laravel environment file
+- path: /storage/logs/laravel.log
+  risk: high
+  category: debug
+  description: Laravel log file
+- path: /package.json
+  risk: medium
+  category: config
+  description: Node.js package.json
+- path: /npm-debug.log
+  risk: medium
+  category: debug
+  description: npm debug log
+- path: /admin
+  risk: high
+  category: admin
+  description: Django admin panel
+- path: /django-admin
+  risk: high
+  category: admin
+  description: Django admin (alt)
+- path: /rails/info/properties
+  risk: high
+  category: debug
+  description: Rails info properties
+- path: /rails/info/routes
+  risk: high
+  category: debug
+  description: Rails routes info
+- path: /console
+  risk: high
+  category: admin
+  description: Web console interface
+- path: /manager
+  risk: high
+  category: admin
+  description: Tomcat manager
+- path: /manager/html
+  risk: critical
+  category: admin
+  description: Tomcat manager HTML
+- path: /host-manager
+  risk: high
+  category: admin
+  description: Tomcat host manager
+- path: /healthcheck
+  risk: low
+  category: monitoring
+  description: Generic health check endpoint
+- path: /ping
+  risk: low
+  category: monitoring
+  description: Ping endpoint
+- path: /livez
+  risk: low
+  category: monitoring
+  description: Kubernetes liveness check
+- path: /cpanel
+  risk: high
+  category: admin
+  description: cPanel interface
+- path: /plesk
+  risk: high
+  category: admin
+  description: Plesk control panel
+- path: /webmin
+  risk: critical
+  category: admin
+  description: Webmin system administration
+- path: /redoc
+  risk: medium
+  category: api-docs
+  description: ReDoc API documentation
+- path: /rapidoc
+  risk: medium
+  category: api-docs
+  description: RapiDoc API documentation
+- path: /scalar
+  risk: medium
+  category: api-docs
+  description: Scalar API documentation
+- path: /actuator/gateway/routes
+  risk: high
+  category: spring
+  description: Spring Cloud Gateway routes
+- path: /actuator/gateway/globalfilters
+  risk: high
+  category: spring
+  description: Spring Cloud Gateway global filters
+- path: /actuator/refresh
+  risk: high
+  category: spring
+  description: Spring Cloud Config refresh endpoint
+- path: /actuator/busrefresh
+  risk: high
+  category: spring
+  description: Spring Cloud Bus refresh
+- path: /actuator/prometheus
+  risk: high
+  category: monitoring
+  description: Prometheus metrics endpoint
+- path: /actuator/liquibase
+  risk: medium
+  category: database
+  description: Liquibase database migration info
+- path: /actuator/flyway
+  risk: medium
+  category: database
+  description: Flyway database migration info
+- path: /actuator/sessions
+  risk: high
+  category: spring
+  description: Spring Session information
+- path: /actuator/startup
+  risk: medium
+  category: spring
+  description: Spring Boot startup tracking
+- path: /actuator/quartz
+  risk: high
+  category: spring
+  description: Quartz scheduler information
+- path: /graphql
+  risk: medium
+  category: api-docs
+  description: GraphQL endpoint
+- path: /graphiql
+  risk: medium
+  category: api-docs
+  description: GraphiQL interface
+- path: /graphql-playground
+  risk: medium
+  category: api-docs
+  description: GraphQL Playground
+- path: /altair
+  risk: medium
+  category: api-docs
+  description: Altair GraphQL client
+- path: /voyager
+  risk: medium
+  category: api-docs
+  description: GraphQL Voyager
+- path: /api/health
+  risk: low
+  category: monitoring
+  description: API health check
+- path: /api/status
+  risk: low
+  category: monitoring
+  description: API status endpoint
+- path: /api/version
+  risk: low
+  category: info
+  description: API version information
+- path: /api/info
+  risk: medium
+  category: info
+  description: API information
+- path: /api/docs
+  risk: medium
+  category: api-docs
+  description: API documentation
+- path: /api/v1/docs
+  risk: medium
+  category: api-docs
+  description: API v1 documentation
+- path: /api/v2/docs
+  risk: medium
+  category: api-docs
+  description: API v2 documentation
+- path: /api/v3/docs
+  risk: medium
+  category: api-docs
+  description: API v3 documentation
+- path: /docs/api
+  risk: medium
+  category: api-docs
+  description: API documentation (alt path)
+- path: /documentation
+  risk: medium
+  category: api-docs
+  description: API documentation
+- path: /api/swagger.json
+  risk: medium
+  category: api-docs
+  description: Swagger JSON in API path
+- path: /api/swagger.yaml
+  risk: medium
+  category: api-docs
+  description: Swagger YAML in API path
+- path: /api/openapi.json
+  risk: medium
+  category: api-docs
+  description: OpenAPI JSON in API path
+- path: /api/openapi.yaml
+  risk: medium
+  category: api-docs
+  description: OpenAPI YAML in API path
+- path: /.well-known/openapi.json
+  risk: medium
+  category: api-docs
+  description: OpenAPI in well-known
+- path: /.well-known/api-docs
+  risk: medium
+  category: api-docs
+  description: API docs in well-known
+- path: /api/explorer
+  risk: medium
+  category: api-docs
+  description: API explorer interface
+- path: /api/console
+  risk: high
+  category: admin
+  description: API console interface
+- path: /api/admin
+  risk: high
+  category: admin
+  description: API admin panel
+- path: /api/debug
+  risk: high
+  category: debug
+  description: API debug endpoint
+- path: /api/test
+  risk: medium
+  category: debug
+  description: API test endpoint
+- path: /api/dev
+  risk: high
+  category: debug
+  description: API development endpoint
+- path: /api/staging
+  risk: high
+  category: debug
+  description: API staging endpoint
+- path: /api/internal
+  risk: high
+  category: admin
+  description: Internal API endpoint
+- path: /internal
+  risk: high
+  category: admin
+  description: Internal endpoint
+- path: /internal/admin
+  risk: critical
+  category: admin
+  description: Internal admin panel
+- path: /internal/debug
+  risk: critical
+  category: debug
+  description: Internal debug endpoint
+- path: /dev
+  risk: high
+  category: debug
+  description: Development endpoint
+- path: /dev/admin
+  risk: critical
+  category: admin
+  description: Development admin
+- path: /dev/debug
+  risk: critical
+  category: debug
+  description: Development debug
+- path: /staging
+  risk: high
+  category: debug
+  description: Staging environment
+- path: /staging/admin
+  risk: critical
+  category: admin
+  description: Staging admin panel
+- path: /test
+  risk: medium
+  category: debug
+  description: Test endpoint
+- path: /testing
+  risk: medium
+  category: debug
+  description: Testing endpoint
+- path: /qa
+  risk: high
+  category: debug
+  description: QA environment
+- path: /beta
+  risk: high
+  category: debug
+  description: Beta environment
+- path: /alpha
+  risk: high
+  category: debug
+  description: Alpha environment
+- path: /demo
+  risk: medium
+  category: debug
+  description: Demo environment
+- path: /sandbox
+  risk: high
+  category: debug
+  description: Sandbox environment
+- path: /playground
+  risk: medium
+  category: debug
+  description: Playground endpoint
+- path: /experimental
+  risk: high
+  category: debug
+  description: Experimental endpoint
+- path: /backup
+  risk: critical
+  category: config
+  description: Backup directory
+- path: /backups
+  risk: critical
+  category: config
+  description: Backups directory
+- path: /backup.sql
+  risk: critical
+  category: database
+  description: SQL backup file
+- path: /backup.tar.gz
+  risk: critical
+  category: config
+  description: Compressed backup
+- path: /backup.zip
+  risk: critical
+  category: config
+  description: ZIP backup file
+- path: /dump.sql
+  risk: critical
+  category: database
+  description: SQL dump file
+- path: /database.sql
+  risk: critical
+  category: database
+  description: Database SQL file
+- path: /db.sql
+  risk: critical
+  category: database
+  description: Database SQL dump
+- path: /data.sql
+  risk: critical
+  category: database
+  description: Data SQL file
+- path: /sql/dump.sql
+  risk: critical
+  category: database
+  description: SQL dump in sql directory
+- path: /sql/backup.sql
+  risk: critical
+  category: database
+  description: SQL backup in sql directory
+- path: /uploads
+  risk: high
+  category: config
+  description: Uploads directory
+- path: /upload
+  risk: high
+  category: config
+  description: Upload directory
+- path: /files
+  risk: high
+  category: config
+  description: Files directory
+- path: /file
+  risk: high
+  category: config
+  description: File directory
+- path: /assets
+  risk: medium
+  category: config
+  description: Assets directory
+- path: /static
+  risk: medium
+  category: config
+  description: Static files directory
+- path: /public
+  risk: medium
+  category: config
+  description: Public directory
+- path: /private
+  risk: critical
+  category: config
+  description: Private directory
+- path: /secret
+  risk: critical
+  category: config
+  description: Secret directory
+- path: /secrets
+  risk: critical
+  category: config
+  description: Secrets directory
+- path: /keys
+  risk: critical
+  category: config
+  description: Keys directory
+- path: /key
+  risk: critical
+  category: config
+  description: Key file or directory
+- path: /credentials
+  risk: critical
+  category: config
+  description: Credentials directory
+- path: /credential
+  risk: critical
+  category: config
+  description: Credential file
+- path: /passwords
+  risk: critical
+  category: config
+  description: Passwords directory
+- path: /password
+  risk: critical
+  category: config
+  description: Password file
+- path: /tokens
+  risk: critical
+  category: config
+  description: Tokens directory
+- path: /token
+  risk: critical
+  category: config
+  description: Token file
+- path: /.aws/credentials
+  risk: critical
+  category: config
+  description: AWS credentials file
+- path: /.aws/config
+  risk: critical
+  category: config
+  description: AWS config file
+- path: /.ssh/id_rsa
+  risk: critical
+  category: config
+  description: SSH private key
+- path: /.ssh/id_rsa.pub
+  risk: high
+  category: config
+  description: SSH public key
+- path: /.ssh/authorized_keys
+  risk: critical
+  category: config
+  description: SSH authorized keys
+- path: /.ssh/config
+  risk: high
+  category: config
+  description: SSH config file
+- path: /id_rsa
+  risk: critical
+  category: config
+  description: SSH private key in root
+- path: /id_rsa.pub
+  risk: high
+  category: config
+  description: SSH public key in root
+- path: /.docker/config.json
+  risk: critical
+  category: config
+  description: Docker config file
+- path: /docker-compose.yml
+  risk: high
+  category: config
+  description: Docker Compose file
+- path: /docker-compose.yaml
+  risk: high
+  category: config
+  description: Docker Compose YAML
+- path: /Dockerfile
+  risk: medium
+  category: config
+  description: Dockerfile
+- path: /.dockerignore
+  risk: low
+  category: config
+  description: Docker ignore file
+- path: /composer.json
+  risk: medium
+  category: config
+  description: PHP Composer config
+- path: /composer.lock
+  risk: medium
+  category: config
+  description: PHP Composer lock
+- path: /Gemfile
+  risk: medium
+  category: config
+  description: Ruby Gemfile
+- path: /Gemfile.lock
+  risk: medium
+  category: config
+  description: Ruby Gemfile lock
+- path: /requirements.txt
+  risk: medium
+  category: config
+  description: Python requirements
+- path: /requirements-dev.txt
+  risk: medium
+  category: config
+  description: Python dev requirements
+- path: /Pipfile
+  risk: medium
+  category: config
+  description: Python Pipfile
+- path: /Pipfile.lock
+  risk: medium
+  category: config
+  description: Python Pipfile lock
+- path: /poetry.lock
+  risk: medium
+  category: config
+  description: Python Poetry lock
+- path: /pyproject.toml
+  risk: medium
+  category: config
+  description: Python project config
+- path: /setup.py
+  risk: medium
+  category: config
+  description: Python setup file
+- path: /.python-version
+  risk: low
+  category: config
+  description: Python version file
+- path: /.ruby-version
+  risk: low
+  category: config
+  description: Ruby version file
+- path: /.node-version
+  risk: low
+  category: config
+  description: Node.js version file
+- path: /.nvmrc
+  risk: low
+  category: config
+  description: Node Version Manager config
+- path: /yarn.lock
+  risk: medium
+  category: config
+  description: Yarn lock file
+- path: /package-lock.json
+  risk: medium
+  category: config
+  description: npm lock file
+- path: /pnpm-lock.yaml
+  risk: medium
+  category: config
+  description: pnpm lock file
+- path: /.npmrc
+  risk: high
+  category: config
+  description: npm config file
+- path: /.yarnrc
+  risk: high
+  category: config
+  description: Yarn config file
+- path: /tsconfig.json
+  risk: medium
+  category: config
+  description: TypeScript config
+- path: /jsconfig.json
+  risk: medium
+  category: config
+  description: JavaScript config
+- path: /webpack.config.js
+  risk: medium
+  category: config
+  description: Webpack config
+- path: /webpack.config.ts
+  risk: medium
+  category: config
+  description: Webpack TypeScript config
+- path: /vite.config.js
+  risk: medium
+  category: config
+  description: Vite config
+- path: /vite.config.ts
+  risk: medium
+  category: config
+  description: Vite TypeScript config
+- path: /next.config.js
+  risk: medium
+  category: config
+  description: Next.js config
+- path: /next.config.ts
+  risk: medium
+  category: config
+  description: Next.js TypeScript config
+- path: /nuxt.config.js
+  risk: medium
+  category: config
+  description: Nuxt.js config
+- path: /nuxt.config.ts
+  risk: medium
+  category: config
+  description: Nuxt.js TypeScript config
+- path: /angular.json
+  risk: medium
+  category: config
+  description: Angular config
+- path: /.angular-cli.json
+  risk: medium
+  category: config
+  description: Angular CLI config (old)
+- path: /vue.config.js
+  risk: medium
+  category: config
+  description: Vue.js config
+- path: /vue.config.ts
+  risk: medium
+  category: config
+  description: Vue.js TypeScript config
+- path: /.env.local
+  risk: critical
+  category: config
+  description: Local environment file
+- path: /.env.development
+  risk: critical
+  category: config
+  description: Development environment file
+- path: /.env.production
+  risk: critical
+  category: config
+  description: Production environment file
+- path: /.env.staging
+  risk: critical
+  category: config
+  description: Staging environment file
+- path: /.env.test
+  risk: critical
+  category: config
+  description: Test environment file
+- path: /.env.example
+  risk: low
+  category: config
+  description: Example environment file
+- path: /.env.template
+  risk: low
+  category: config
+  description: Environment template
+- path: /.env.backup
+  risk: critical
+  category: config
+  description: Environment backup file
+- path: /.env.old
+  risk: critical
+  category: config
+  description: Old environment file
+- path: /.env.bak
+  risk: critical
+  category: config
+  description: Environment backup
+- path: /config.env
+  risk: critical
+  category: config
+  description: Config environment file
+- path: /config.local.env
+  risk: critical
+  category: config
+  description: Local config environment
+- path: /settings.env
+  risk: critical
+  category: config
+  description: Settings environment file
+- path: /secrets.env
+  risk: critical
+  category: config
+  description: Secrets environment file
+- path: /.envrc
+  risk: high
+  category: config
+  description: direnv config file
+- path: /.flaskenv
+  risk: high
+  category: config
+  description: Flask environment file
+- path: /.env.development.local
+  risk: critical
+  category: config
+  description: Development local env
+- path: /.env.production.local
+  risk: critical
+  category: config
+  description: Production local env
+- path: /.env.test.local
+  risk: critical
+  category: config
+  description: Test local env
+- path: /config/database.yml
+  risk: critical
+  category: config
+  description: Rails database config
+- path: /config/secrets.yml
+  risk: critical
+  category: config
+  description: Rails secrets config
+- path: /config/application.yml
+  risk: high
+  category: config
+  description: Rails application config
+- path: /config/credentials.yml.enc
+  risk: high
+  category: config
+  description: Rails encrypted credentials
+- path: /config/master.key
+  risk: critical
+  category: config
+  description: Rails master key
+- path: /config/initializers/secret_token.rb
+  risk: critical
+  category: config
+  description: Rails secret token
+- path: /config/initializers/devise.rb
+  risk: high
+  category: config
+  description: Rails Devise config
+- path: /config/settings.yml
+  risk: high
+  category: config
+  description: Settings YAML config
+- path: /config/settings.json
+  risk: high
+  category: config
+  description: Settings JSON config
+- path: /config/settings.xml
+  risk: high
+  category: config
+  description: Settings XML config
+- path: /config/production.yml
+  risk: critical
+  category: config
+  description: Production config YAML
+- path: /config/production.json
+  risk: critical
+  category: config
+  description: Production config JSON
+- path: /config/development.yml
+  risk: high
+  category: config
+  description: Development config YAML
+- path: /config/development.json
+  risk: high
+  category: config
+  description: Development config JSON
+- path: /config/staging.yml
+  risk: high
+  category: config
+  description: Staging config YAML
+- path: /config/staging.json
+  risk: high
+  category: config
+  description: Staging config JSON
+- path: /config/test.yml
+  risk: high
+  category: config
+  description: Test config YAML
+- path: /config/test.json
+  risk: high
+  category: config
+  description: Test config JSON
+- path: /config/local.yml
+  risk: critical
+  category: config
+  description: Local config YAML
+- path: /config/local.json
+  risk: critical
+  category: config
+  description: Local config JSON
+- path: /config/appsettings.json
+  risk: high
+  category: config
+  description: .NET appsettings config
+- path: /config/appsettings.Development.json
+  risk: high
+  category: config
+  description: .NET development appsettings
+- path: /config/appsettings.Production.json
+  risk: critical
+  category: config
+  description: .NET production appsettings
+- path: /config/appsettings.Staging.json
+  risk: high
+  category: config
+  description: .NET staging appsettings
+- path: /appsettings.json
+  risk: high
+  category: config
+  description: .NET appsettings in root
+- path: /appsettings.Development.json
+  risk: high
+  category: config
+  description: .NET dev appsettings in root
+- path: /appsettings.Production.json
+  risk: critical
+  category: config
+  description: .NET prod appsettings in root
+- path: /appsettings.Staging.json
+  risk: high
+  category: config
+  description: .NET staging appsettings in root
+- path: /appsettings.local.json
+  risk: critical
+  category: config
+  description: .NET local appsettings
+- path: /app.config
+  risk: high
+  category: config
+  description: .NET app config
+- path: /web.config
+  risk: high
+  category: config
+  description: ASP.NET web config
+- path: /Web.config
+  risk: high
+  category: config
+  description: ASP.NET Web config (capitalized)
+- path: /application.properties
+  risk: critical
+  category: config
+  description: Java application properties
+- path: /application-dev.properties
+  risk: high
+  category: config
+  description: Java dev properties
+- path: /application-prod.properties
+  risk: critical
+  category: config
+  description: Java prod properties
+- path: /application-staging.properties
+  risk: high
+  category: config
+  description: Java staging properties
+- path: /application-test.properties
+  risk: high
+  category: config
+  description: Java test properties
+- path: /application-local.properties
+  risk: critical
+  category: config
+  description: Java local properties
+- path: /application.yml
+  risk: critical
+  category: config
+  description: Java application YAML
+- path: /application-dev.yml
+  risk: high
+  category: config
+  description: Java dev YAML
+- path: /application-prod.yml
+  risk: critical
+  category: config
+  description: Java prod YAML
+- path: /application-staging.yml
+  risk: high
+  category: config
+  description: Java staging YAML
+- path: /application-test.yml
+  risk: high
+  category: config
+  description: Java test YAML
+- path: /application-local.yml
+  risk: critical
+  category: config
+  description: Java local YAML
+- path: /bootstrap.properties
+  risk: high
+  category: config
+  description: Spring Boot bootstrap properties
+- path: /bootstrap.yml
+  risk: high
+  category: config
+  description: Spring Boot bootstrap YAML
+- path: /logback.xml
+  risk: medium
+  category: config
+  description: Logback configuration
+- path: /logback-spring.xml
+  risk: medium
+  category: config
+  description: Logback Spring config
+- path: /log4j.properties
+  risk: medium
+  category: config
+  description: Log4j properties
+- path: /log4j.xml
+  risk: medium
+  category: config
+  description: Log4j XML config
+- path: /log4j2.xml
+  risk: medium
+  category: config
+  description: Log4j2 XML config
+- path: /log4j2.properties
+  risk: medium
+  category: config
+  description: Log4j2 properties
+- path: /logging.properties
+  risk: medium
+  category: config
+  description: Java logging properties
+- path: /logging.xml
+  risk: medium
+  category: config
+  description: Java logging XML
+- path: /server.xml
+  risk: high
+  category: config
+  description: Tomcat server config
+- path: /context.xml
+  risk: high
+  category: config
+  description: Tomcat context config
+- path: /tomcat-users.xml
+  risk: critical
+  category: config
+  description: Tomcat users configuration
+- path: /web.xml
+  risk: high
+  category: config
+  description: Java web.xml
+- path: /Web.xml
+  risk: high
+  category: config
+  description: Java Web.xml (capitalized)
+- path: /struts.xml
+  risk: high
+  category: config
+  description: Apache Struts config
+- path: /struts-config.xml
+  risk: high
+  category: config
+  description: Struts config (old format)
+- path: /hibernate.cfg.xml
+  risk: high
+  category: config
+  description: Hibernate configuration
+- path: /persistence.xml
+  risk: high
+  category: config
+  description: JPA persistence config
+- path: /ehcache.xml
+  risk: medium
+  category: config
+  description: EhCache configuration
+- path: /cache.xml
+  risk: medium
+  category: config
+  description: Cache configuration
+- path: /redis.conf
+  risk: high
+  category: config
+  description: Redis configuration
+- path: /redis.config
+  risk: high
+  category: config
+  description: Redis config (alt)
+- path: /mongodb.conf
+  risk: high
+  category: config
+  description: MongoDB configuration
+- path: /mongod.conf
+  risk: high
+  category: config
+  description: MongoDB daemon config
+- path: /my.cnf
+  risk: high
+  category: config
+  description: MySQL configuration
+- path: /my.ini
+  risk: high
+  category: config
+  description: MySQL config (Windows)
+- path: /mysql.cnf
+  risk: high
+  category: config
+  description: MySQL config (alt)
+- path: /postgresql.conf
+  risk: high
+  category: config
+  description: PostgreSQL configuration
+- path: /pg_hba.conf
+  risk: critical
+  category: config
+  description: PostgreSQL host-based auth
+- path: /pg_ident.conf
+  risk: high
+  category: config
+  description: PostgreSQL ident config
+- path: /.htaccess
+  risk: high
+  category: config
+  description: Apache .htaccess file
+- path: /.htpasswd
+  risk: critical
+  category: config
+  description: Apache password file
+- path: /.htgroup
+  risk: high
+  category: config
+  description: Apache group file
+- path: /httpd.conf
+  risk: high
+  category: config
+  description: Apache HTTPD config
+- path: /apache2.conf
+  risk: high
+  category: config
+  description: Apache2 configuration
+- path: /nginx.conf
+  risk: high
+  category: config
+  description: Nginx configuration
+- path: /nginx.conf.bak
+  risk: high
+  category: config
+  description: Nginx config backup
+- path: /.nginx.conf
+  risk: high
+  category: config
+  description: Nginx hidden config
+- path: /php.ini
+  risk: high
+  category: config
+  description: PHP configuration
+- path: /php.ini.bak
+  risk: high
+  category: config
+  description: PHP config backup
+- path: /.php.ini
+  risk: high
+  category: config
+  description: PHP hidden config
+- path: /phpinfo.php
+  risk: high
+  category: debug
+  description: PHP info page
+- path: /info.php
+  risk: high
+  category: debug
+  description: PHP info (alt name)
+- path: /test.php
+  risk: medium
+  category: debug
+  description: PHP test file
+- path: /phpinfo
+  risk: high
+  category: debug
+  description: PHP info endpoint
+- path: /phpinfo/
+  risk: high
+  category: debug
+  description: PHP info directory
+- path: /wp-config.php
+  risk: critical
+  category: config
+  description: WordPress configuration
+- path: /wp-config.php.bak
+  risk: critical
+  category: config
+  description: WordPress config backup
+- path: /wp-config.php.old
+  risk: critical
+  category: config
+  description: WordPress config old
+- path: /wp-config.php.save
+  risk: critical
+  category: config
+  description: WordPress config save
+- path: /wp-config.php.orig
+  risk: critical
+  category: config
+  description: WordPress config original
+- path: /wp-config.php.tmp
+  risk: critical
+  category: config
+  description: WordPress config temp
+- path: /wp-config.php~
+  risk: critical
+  category: config
+  description: WordPress config backup (~)
+- path: /wp-config-sample.php
+  risk: low
+  category: config
+  description: WordPress config sample
+- path: /wp-content/debug.log
+  risk: high
+  category: debug
+  description: WordPress debug log
+- path: /wp-content/uploads/.htaccess
+  risk: medium
+  category: config
+  description: WordPress uploads .htaccess
+- path: /xmlrpc.php
+  risk: medium
+  category: api
+  description: WordPress XML-RPC
+- path: /wp-json
+  risk: medium
+  category: api
+  description: WordPress REST API
+- path: /wp-json/wp/v2
+  risk: medium
+  category: api
+  description: WordPress REST API v2
+- path: /wp-json/oembed/1.0
+  risk: low
+  category: api
+  description: WordPress oEmbed API
+- path: /wp-includes
+  risk: medium
+  category: config
+  description: WordPress includes directory
+- path: /wp-content
+  risk: medium
+  category: config
+  description: WordPress content directory
+- path: /wp-admin/install.php
+  risk: high
+  category: admin
+  description: WordPress installation
+- path: /wp-admin/setup-config.php
+  risk: high
+  category: admin
+  description: WordPress setup config
+- path: /wp-admin/upgrade.php
+  risk: high
+  category: admin
+  description: WordPress upgrade
+- path: /wp-cron.php
+  risk: low
+  category: admin
+  description: WordPress cron
+- path: /wp-load.php
+  risk: medium
+  category: config
+  description: WordPress loader
+- path: /readme.html
+  risk: low
+  category: info
+  description: WordPress readme
+- path: /license.txt
+  risk: low
+  category: info
+  description: WordPress license
+- path: /wp-trackback.php
+  risk: low
+  category: api
+  description: WordPress trackback
+- path: /wp-comments-post.php
+  risk: low
+  category: api
+  description: WordPress comments
+- path: /.well-known/change-password
+  risk: low
+  category: info
+  description: Well-known change password
+- path: /.well-known/security.txt
+  risk: low
+  category: info
+  description: Security policy file
+- path: /.well-known/robots.txt
+  risk: low
+  category: info
+  description: Robots in well-known
+- path: /.well-known/apple-app-site-association
+  risk: low
+  category: info
+  description: Apple app site association
+- path: /.well-known/assetlinks.json
+  risk: low
+  category: info
+  description: Android asset links
+- path: /.well-known/matrix/server
+  risk: low
+  category: info
+  description: Matrix server discovery
+- path: /.well-known/webfinger
+  risk: low
+  category: info
+  description: WebFinger discovery
+- path: /.well-known/nodeinfo
+  risk: low
+  category: info
+  description: NodeInfo discovery
+- path: /.well-known/host-meta
+  risk: low
+  category: info
+  description: Host metadata
+- path: /.well-known/host-meta.json
+  risk: low
+  category: info
+  description: Host metadata JSON
+- path: /.well-known/caldav
+  risk: low
+  category: info
+  description: CalDAV discovery
+- path: /.well-known/carddav
+  risk: low
+  category: info
+  description: CardDAV discovery
+- path: /.well-known/mta-sts.txt
+  risk: low
+  category: info
+  description: MTA-STS policy
+- path: /.well-known/dnt-policy.txt
+  risk: low
+  category: info
+  description: Do Not Track policy
+- path: /.well-known/dnt
+  risk: low
+  category: info
+  description: Do Not Track endpoint
+- path: /.well-known/report-uri
+  risk: low
+  category: info
+  description: Report URI
+- path: /.well-known/gpc.json
+  risk: low
+  category: info
+  description: Global Privacy Control
+- path: /.well-known/time
+  risk: low
+  category: info
+  description: Time endpoint
+- path: /.well-known/jmap
+  risk: low
+  category: info
+  description: JMAP discovery
+- path: /.well-known/matrix
+  risk: low
+  category: info
+  description: Matrix discovery
+- path: /.well-known/stellar.toml
+  risk: low
+  category: info
+  description: Stellar TOML config
+- path: /.well-known/did.json
+  risk: low
+  category: info
+  description: Decentralized Identifier
+- path: /.well-known/webfinger.json
+  risk: low
+  category: info
+  description: WebFinger JSON
+- path: /.well-known/oauth-authorization-server
+  risk: low
+  category: info
+  description: OAuth authorization server
+- path: /.well-known/oauth-token-endpoint
+  risk: low
+  category: info
+  description: OAuth token endpoint
+- path: /.well-known/openid-configuration
+  risk: low
+  category: info
+  description: OpenID Connect configuration
+- path: /.well-known/jwks.json
+  risk: low
+  category: info
+  description: JSON Web Key Set
+- path: /.well-known/acme-challenge
+  risk: low
+  category: info
+  description: ACME challenge directory
+- path: /.well-known/pki-validation
+  risk: low
+  category: info
+  description: PKI validation
+- path: /.well-known/pki-validation/fileauth.txt
+  risk: low
+  category: info
+  description: PKI validation file
+- path: /.well-known/letsencrypt
+  risk: low
+  category: info
+  description: Let's Encrypt validation
+- path: /.well-known/lets-encrypt
+  risk: low
+  category: info
+  description: Let's Encrypt (alt)
+- path: /.well-known/acme-challenge/.well-known/acme-challenge
+  risk: low
+  category: info
+  description: ACME challenge nested
+- path: /.well-known/caldav/
+  risk: low
+  category: info
+  description: CalDAV directory
+- path: /.well-known/carddav/
+  risk: low
+  category: info
+  description: CardDAV directory
+- path: /.well-known/matrix/server.json
+  risk: low
+  category: info
+  description: Matrix server JSON
+- path: /.well-known/matrix/client
+  risk: low
+  category: info
+  description: Matrix client discovery
+- path: /.well-known/matrix/client.json
+  risk: low
+  category: info
+  description: Matrix client JSON
+- path: /.well-known/webfinger
+  risk: low
+  category: info
+  description: WebFinger endpoint
+- path: /.well-known/nodeinfo/2.0
+  risk: low
+  category: info
+  description: NodeInfo 2.0
+- path: /.well-known/nodeinfo/2.1
+  risk: low
+  category: info
+  description: NodeInfo 2.1
+- path: /.well-known/host-meta.xml
+  risk: low
+  category: info
+  description: Host metadata XML
+- path: /.well-known/mta-sts.txt
+  risk: low
+  category: info
+  description: MTA-STS policy file
+- path: /.well-known/dnt-policy.txt
+  risk: low
+  category: info
+  description: DNT policy file
+- path: /.well-known/report-uri/
+  risk: low
+  category: info
+  description: Report URI directory
+- path: /.well-known/gpc.json
+  risk: low
+  category: info
+  description: Global Privacy Control JSON
+- path: /.well-known/time/
+  risk: low
+  category: info
+  description: Time directory
+- path: /.well-known/jmap/
+  risk: low
+  category: info
+  description: JMAP directory
+- path: /.well-known/matrix/
+  risk: low
+  category: info
+  description: Matrix directory
+- path: /.well-known/stellar.toml
+  risk: low
+  category: info
+  description: Stellar configuration
+- path: /.well-known/did.json
+  risk: low
+  category: info
+  description: DID JSON
+- path: /.well-known/webfinger.json
+  risk: low
+  category: info
+  description: WebFinger JSON format
+- path: /.well-known/oauth-authorization-server/
+  risk: low
+  category: info
+  description: OAuth auth server directory
+- path: /.well-known/oauth-token-endpoint/
+  risk: low
+  category: info
+  description: OAuth token endpoint directory
+- path: /.well-known/openid-configuration
+  risk: low
+  category: info
+  description: OpenID Connect config
+- path: /.well-known/jwks.json
+  risk: low
+  category: info
+  description: JWKS JSON
+- path: /.well-known/acme-challenge/
+  risk: low
+  category: info
+  description: ACME challenge directory
+- path: /.well-known/pki-validation/
+  risk: low
+  category: info
+  description: PKI validation directory
+- path: /.well-known/pki-validation/fileauth.txt
+  risk: low
+  category: info
+  description: PKI validation file
+- path: /.well-known/letsencrypt/
+  risk: low
+  category: info
+  description: Let's Encrypt directory
+- path: /.well-known/lets-encrypt/
+  risk: low
+  category: info
+  description: Let's Encrypt alt directory
+- path: /.well-known/acme-challenge/.well-known/acme-challenge/
+  risk: low
+  category: info
+  description: ACME nested directory
+- path: /.well-known/caldav/
+  risk: low
+  category: info
+  description: CalDAV endpoint
+- path: /.well-known/carddav/
+  risk: low
+  category: info
+  description: CardDAV endpoint
+- path: /.well-known/matrix/server.json
+  risk: low
+  category: info
+  description: Matrix server config JSON
+- path: /.well-known/matrix/client
+  risk: low
+  category: info
+  description: Matrix client endpoint
+- path: /.well-known/matrix/client.json
+  risk: low
+  category: info
+  description: Matrix client config JSON
+- path: /.well-known/webfinger
+  risk: low
+  category: info
+  description: WebFinger discovery endpoint
+- path: /.well-known/nodeinfo/2.0
+  risk: low
+  category: info
+  description: NodeInfo 2.0 endpoint
+- path: /.well-known/nodeinfo/2.1
+  risk: low
+  category: info
+  description: NodeInfo 2.1 endpoint
+- path: /.well-known/host-meta.xml
+  risk: low
+  category: info
+  description: Host metadata XML format
+- path: /.well-known/mta-sts.txt
+  risk: low
+  category: info
+  description: MTA-STS policy text
+- path: /.well-known/dnt-policy.txt
+  risk: low
+  category: info
+  description: DNT policy text
+- path: /.well-known/report-uri/
+  risk: low
+  category: info
+  description: Report URI endpoint
+- path: /.well-known/gpc.json
+  risk: low
+  category: info
+  description: GPC JSON endpoint
+- path: /.well-known/time/
+  risk: low
+  category: info
+  description: Time endpoint directory
+- path: /.well-known/jmap/
+  risk: low
+  category: info
+  description: JMAP endpoint directory
+- path: /.well-known/matrix/
+  risk: low
+  category: info
+  description: Matrix endpoint directory
+- path: /.well-known/stellar.toml
+  risk: low
+  category: info
+  description: Stellar TOML config file
+- path: /.well-known/did.json
+  risk: low
+  category: info
+  description: DID JSON file
+- path: /.well-known/webfinger.json
+  risk: low
+  category: info
+  description: WebFinger JSON file
+- path: /.well-known/oauth-authorization-server/
+  risk: low
+  category: info
+  description: OAuth auth server endpoint
+- path: /.well-known/oauth-token-endpoint/
+  risk: low
+  category: info
+  description: OAuth token endpoint
+- path: /.well-known/openid-configuration
+  risk: low
+  category: info
+  description: OpenID Connect configuration endpoint
+- path: /.well-known/jwks.json
+  risk: low
+  category: info
+  description: JWKS JSON endpoint
+- path: /.well-known/acme-challenge/
+  risk: low
+  category: info
+  description: ACME challenge endpoint
+- path: /.well-known/pki-validation/
+  risk: low
+  category: info
+  description: PKI validation endpoint
+- path: /.well-known/pki-validation/fileauth.txt
+  risk: low
+  category: info
+  description: PKI validation file endpoint
+- path: /.well-known/letsencrypt/
+  risk: low
+  category: info
+  description: Let's Encrypt endpoint
+- path: /.well-known/lets-encrypt/
+  risk: low
+  category: info
+  description: Let's Encrypt alt endpoint
+- path: /.well-known/acme-challenge/.well-known/acme-challenge/
+  risk: low
+  category: info
+  description: ACME nested endpoint
